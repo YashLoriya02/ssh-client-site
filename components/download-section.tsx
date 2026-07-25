@@ -83,7 +83,7 @@ export function DownloadSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-2">
+        <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {downloads.map((download) => {
             const recommended = platform === download.platform && (
               download.platform !== "macos" || download.id === "mac-arm64"

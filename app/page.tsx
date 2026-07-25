@@ -297,28 +297,6 @@ export default function Home() {
 
       <DownloadSection />
 
-      <section className="px-5 pb-24 sm:px-8">
-        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[28px] border border-blue-300/15 bg-linear-to-br from-blue-500/20 via-indigo-500/10 to-transparent px-7 py-14 text-center sm:px-12 sm:py-20">
-          <div className="absolute inset-0 -z-10 grid-fade opacity-40" />
-          <h2 className="text-balance text-3xl font-semibold tracking-[-0.04em] text-white sm:text-5xl">
-            Make remote work feel local.
-          </h2>
-          <p className="mx-auto mt-5 max-w-xl text-pretty text-base leading-7 text-slate-400">
-            Download {appName} and keep your SSH workflow organized in one
-            focused desktop application.
-          </p>
-          <div className="mt-8 flex justify-center">
-            <a
-              href="#downloads"
-              className="button-shine inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-white px-6 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-blue-50"
-            >
-              Download now
-              <ArrowRight className="size-4" />
-            </a>
-          </div>
-        </div>
-      </section>
-
       <footer className="border-t border-white/[0.07] px-5 py-8 sm:px-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-5 sm:flex-row">
           <Brand />
